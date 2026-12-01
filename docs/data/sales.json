@@ -1,15 +1,81 @@
 {
- "updatedAt": "2026-11-30T17:45:03.114Z",
- "count": 141,
+ "updatedAt": "2026-12-01T08:05:17.595Z",
+ "count": 143,
  "log": [
   "TRAICY: 30 items, 11 sale-ish",
-  "TRAICY: 30 items, 2 sale-ish",
-  "sky-budget: 10 items, 1 sale-ish",
+  "TRAICY: 30 items, 1 sale-ish",
+  "sky-budget: 10 items, 2 sale-ish",
   "トラベルWatch: 15 items, 0 sale-ish",
-  "Aviation Wire: 10 items, 1 sale-ish",
+  "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 503 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "a7ca8d6ba1ab",
+   "source": "sky-budget",
+   "airlines": [
+    "JAL"
+   ],
+   "category": "LCC・FSCの航空券セール情報",
+   "title": "JALとJAC、奄美群島の世界自然遺産登録5周年で特別プロモーション 限定タイムセールやモンベルとのコラボTシャツを展開",
+   "link": "https://sky-budget.com/2026/12/01/jal-and-jac-launch-special-promotion-to-mark-5th-anniversary-of-amami-islands-world-natural-heritage-designation/",
+   "published": "2026-12-01T05:01:01.000Z",
+   "summary": "日本航空（JAL）と日本エアコミューター（JAC）は2026年12月1日、「奄美大島、徳之島、沖縄島北部及び西表島」の世界自然遺産登録5周年を記念した特別プロモーションを展開すると発表しました。夏場に観光需要が集中する一方、比較的落ち着く冬場の奄美群島への送客を促進することで観光需要を分散させ、地域経済の通年での安定化と自然環境の保全活動への還元を目指します。\n 目玉の一つであるタイムセールは、2",
+   "routes": [
+    "福岡⇄鹿児島",
+    "奄美⇄福岡"
+   ],
+   "cities": [
+    "奄美",
+    "タイ",
+    "沖縄",
+    "東京",
+    "大阪",
+    "福岡",
+    "鹿児島"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [
+    "5,000円"
+   ],
+   "firstSeen": "2026-12-01T08:05:17.595Z"
+  },
+  {
+   "id": "b182051f2739",
+   "source": "sky-budget",
+   "airlines": [
+    "ZIPAIR"
+   ],
+   "category": "",
+   "title": "ZIPAIR、2027年夏スケジュールのホノルル・シンガポール線を販売開始 片道1万2,740円から",
+   "link": "https://sky-budget.com/2026/12/01/zipair-news-dec2026/",
+   "published": "2026-12-01T04:10:31.000Z",
+   "summary": "ZIPAIR Tokyoは2026年12月1日、2027年夏スケジュール期間搭乗分となる成田～ホノルル線および成田～シンガポール線の航空券販売を、同日12時より開始すると発表しました。 両路線とも燃油サーチャージ（燃油特別付加運賃）は設定されておらず、成田発の片道運賃（1席あたり）はシンガポール線が12,740円から、ホノルル線が35,100円からとなります。\n各路線の運賃（成田発・片道1席あたり",
+   "routes": [
+    "ホノルル⇄東京",
+    "シンガポール⇄東京"
+   ],
+   "cities": [
+    "ホノルル",
+    "シンガポール",
+    "東京",
+    "台北"
+   ],
+   "salePeriod": "販売開始 ZIPAIR、成田空港でハロウィンイベントを開催 本格的な仮装で魅せる「機外からの空の旅」 ZIPAIR、本邦エアライン初となる東京/成田～トロント線に就航決定 2027年3月2",
+   "boardingPeriod": "",
+   "prices": [
+    "12,740円から",
+    "35,100円から",
+    "98,800円から",
+    "7,000円",
+    "78,400円から",
+    "5,000円",
+    "11,000円",
+    "8,500円"
+   ],
+   "firstSeen": "2026-12-01T08:05:17.595Z"
+  },
   {
    "id": "1d883852e121",
    "source": "TRAICY",
@@ -226,28 +292,6 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -269,6 +313,28 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -3624,6 +3690,23 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -3637,23 +3720,6 @@
    "cities": [
     "神戸"
    ],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
