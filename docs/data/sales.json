@@ -1,15 +1,38 @@
 {
- "updatedAt": "2026-12-01T08:05:17.595Z",
- "count": 143,
+ "updatedAt": "2026-12-02T07:23:28.252Z",
+ "count": 144,
  "log": [
   "TRAICY: 30 items, 11 sale-ish",
   "TRAICY: 30 items, 1 sale-ish",
-  "sky-budget: 10 items, 2 sale-ish",
+  "sky-budget: 10 items, 0 sale-ish",
   "トラベルWatch: 15 items, 0 sale-ish",
   "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 503 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "ecb41c729e7e",
+   "source": "TRAICY",
+   "airlines": [
+    "JAL"
+   ],
+   "category": "セール",
+   "title": "ジャルパック、「九州ふっこう応援割」の販売開始　熊本県対象、12月2日午前10時から",
+   "link": "https://www.traicy.com/posts/20261202394252/",
+   "published": "2026-12-02T01:03:53.000Z",
+   "summary": "ジャルパック（JALパック）は、旅行支援「九州ふっこう応援割」の熊本県の第2弾の販売を、12月2日午前10時から開始した。 販売対象は航空券と宿泊がセットになったダイナミックパッケージのみとなる。旅行期間は2027年1月 […]",
+   "routes": [],
+   "cities": [
+    "熊本",
+    "鹿児島"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "旅行期間は2027年1月4日から2月18日（翌日チェックアウト）まで",
+   "prices": [
+    "35,000円"
+   ],
+   "firstSeen": "2026-12-02T07:23:28.252Z"
+  },
   {
    "id": "a7ca8d6ba1ab",
    "source": "sky-budget",
@@ -292,6 +315,28 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -313,28 +358,6 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -3690,23 +3713,6 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -3720,6 +3726,23 @@
    "cities": [
     "神戸"
    ],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
