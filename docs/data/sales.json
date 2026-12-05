@@ -1,15 +1,53 @@
 {
- "updatedAt": "2026-12-04T16:31:01.270Z",
- "count": 148,
+ "updatedAt": "2026-12-05T00:21:24.128Z",
+ "count": 149,
  "log": [
   "TRAICY: 30 items, 9 sale-ish",
-  "TRAICY: 30 items, 2 sale-ish",
-  "sky-budget: 10 items, 1 sale-ish",
+  "TRAICY: 30 items, 1 sale-ish",
+  "sky-budget: 10 items, 2 sale-ish",
   "トラベルWatch: 15 items, 0 sale-ish",
   "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 503 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "9f6033e72f50",
+   "source": "sky-budget",
+   "airlines": [
+    "ANA",
+    "AIRDO",
+    "ソラシドエア"
+   ],
+   "category": "LCC・FSCの航空券セール情報・セール",
+   "title": "ソラシドエア、国内8路線を対象に片道9,900円からのセールを2026年12月8日0時から開催",
+   "link": "https://sky-budget.com/2026/12/05/solaseed-air-sale-2026/",
+   "published": "2026-12-04T22:35:59.000Z",
+   "summary": "ソラシドエアは、国内8路線を対象に片道9,900円からのセール金額となる「ソラシドスペシャル」の販売を2026年12月8日0時から開始します。詳細は以下の通りです。\n【対象路線】\n《羽田発着》那覇9,900円～、宮崎10,890円～、熊本10,890円～、長崎10,890円～、大分10,890円～\n《中部発着》宮崎10,450円～\n《那覇発着》宮崎10,450円～、鹿児島10,450円～\n【予約期",
+   "routes": [
+    "札幌⇄東京"
+   ],
+   "cities": [
+    "東京",
+    "沖縄",
+    "宮崎",
+    "熊本",
+    "長崎",
+    "大分",
+    "名古屋",
+    "鹿児島",
+    "札幌",
+    "女満別"
+   ],
+   "salePeriod": "予約期間】2026年12月8日（火）0:00～12月13日（日）23:59 【搭乗期間】2027年1月6日（水）～3月11日（木） 予約はこちら 最安値航空券の検索・予約はこちら ANAホ",
+   "boardingPeriod": "搭乗期間】2027年1月6日（水）～3月11日（木） 予約はこちら 最安値航空券の検索・予約はこちら ANAホールディングス、AIRDO・ソラシドエアの共同持株会社を完全子会社化へ 中期的",
+   "prices": [
+    "片道9,900円から",
+    "9,900円～",
+    "10,890円～",
+    "10,450円～"
+   ],
+   "firstSeen": "2026-12-05T00:21:24.128Z"
+  },
   {
    "id": "d341dcd567f6",
    "source": "TRAICY",
@@ -426,6 +464,28 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -447,28 +507,6 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -3824,23 +3862,6 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -3854,6 +3875,23 @@
    "cities": [
     "神戸"
    ],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
