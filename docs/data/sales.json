@@ -1,15 +1,51 @@
 {
- "updatedAt": "2026-12-07T01:35:51.012Z",
- "count": 150,
+ "updatedAt": "2026-12-07T10:43:41.553Z",
+ "count": 151,
  "log": [
   "TRAICY: 30 items, 9 sale-ish",
   "TRAICY: 30 items, 1 sale-ish",
-  "sky-budget: 10 items, 0 sale-ish",
+  "sky-budget: 10 items, 1 sale-ish",
   "トラベルWatch: 15 items, 0 sale-ish",
   "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 503 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "c089fcb8293b",
+   "source": "sky-budget",
+   "airlines": [
+    "ジェットスター"
+   ],
+   "category": "LCC・FSCの航空券セール情報・セール",
+   "title": "ジェットスター・ジャパン、台湾4路線を対象に片道7,990円からのセールを12月11日12時から開催",
+   "link": "https://sky-budget.com/2026/12/07/jetstar-japan-sale-dec2026/",
+   "published": "2026-12-07T10:27:53.000Z",
+   "summary": "ジェットスター・ジャパンは、沖縄/那覇～高雄線の就航を記念して、台湾路線全4路線を対象に片道7,990円からの特別セールを2026年12月11日12時より開催します。詳細は以下の通りです。\n【セール対象路線】※一部を除き、日本発の往路便のみ対象\n◇東京/成田～台北/桃園 9,290円～\n◇東京/成田～高雄 9,990円～\n◇大阪/関西～台北/桃園 8,690円～\n◇沖縄/那覇～高雄 7,990円～",
+   "routes": [
+    "沖縄⇄高雄",
+    "台北⇄東京",
+    "東京⇄高雄",
+    "台北⇄大阪"
+   ],
+   "cities": [
+    "台湾",
+    "沖縄",
+    "高雄",
+    "東京",
+    "台北",
+    "大阪"
+   ],
+   "salePeriod": "販売期間≫2026年12月11日12:00～12月14日16:59※完売次第終了",
+   "boardingPeriod": "搭乗期間≫2027年1月5日～5月13日（除外期間あり）※座席数・曜日限定",
+   "prices": [
+    "片道7,990円から",
+    "9,290円～",
+    "9,990円～",
+    "8,690円～",
+    "7,990円～"
+   ],
+   "firstSeen": "2026-12-07T10:43:41.553Z"
+  },
   {
    "id": "f03b31dddcf9",
    "source": "TRAICY",
@@ -482,28 +518,6 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -525,6 +539,28 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -3880,6 +3916,23 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -3893,23 +3946,6 @@
    "cities": [
     "神戸"
    ],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
