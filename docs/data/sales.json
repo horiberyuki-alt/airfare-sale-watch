@@ -1,15 +1,65 @@
 {
- "updatedAt": "2026-12-08T12:34:45.608Z",
- "count": 153,
+ "updatedAt": "2026-12-09T00:26:33.367Z",
+ "count": 155,
  "log": [
   "TRAICY: 30 items, 9 sale-ish",
   "TRAICY: 30 items, 1 sale-ish",
   "sky-budget: 10 items, 1 sale-ish",
-  "トラベルWatch: 15 items, 0 sale-ish",
+  "トラベルWatch: 15 items, 2 sale-ish",
   "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 503 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "9c96562c1087",
+   "source": "トラベルWatch",
+   "airlines": [
+    "JAL"
+   ],
+   "category": "",
+   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
+   "published": "2026-12-08T15:00:00.000Z",
+   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
+   "routes": [
+    "奄美⇄東京"
+   ],
+   "cities": [
+    "東京",
+    "奄美",
+    "タイ"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
+   "prices": [],
+   "firstSeen": "2026-12-09T00:26:33.367Z"
+  },
+  {
+   "id": "1483aa6901bf",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、羽田～新千歳1万450円、羽田～那覇1万1440円などの国内線タイムセール。本日0時開始",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2163011.html",
+   "published": "2026-12-08T15:00:00.000Z",
+   "summary": "ANAは、国内線航空券タイムセールを12月9日0時～15日23時59分に実施する。対象搭乗期間は2027年1月18日～5月31日。",
+   "routes": [
+    "札幌⇄東京",
+    "東京⇄沖縄"
+   ],
+   "cities": [
+    "東京",
+    "札幌",
+    "沖縄",
+    "タイ"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は2027年1月18日～5月31日",
+   "prices": [],
+   "firstSeen": "2026-12-09T00:26:33.367Z"
+  },
   {
    "id": "ec27eb72f62b",
    "source": "TRAICY",
@@ -621,6 +671,28 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -642,28 +714,6 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -4019,23 +4069,6 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -4049,6 +4082,23 @@
    "cities": [
     "神戸"
    ],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
