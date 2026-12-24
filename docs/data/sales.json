@@ -1,15 +1,116 @@
 {
- "updatedAt": "2026-12-23T22:24:31.003Z",
- "count": 179,
+ "updatedAt": "2026-12-24T04:03:32.430Z",
+ "count": 182,
  "log": [
   "TRAICY: 30 items, 6 sale-ish",
   "TRAICY: 30 items, 1 sale-ish",
-  "sky-budget: 10 items, 3 sale-ish",
+  "sky-budget: 10 items, 4 sale-ish",
   "トラベルWatch: 15 items, 0 sale-ish",
-  "Aviation Wire: 10 items, 0 sale-ish",
+  "Aviation Wire: 10 items, 1 sale-ish",
   "スカイマーク公式: ERROR HTTP 403 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "28f406bdae8c",
+   "source": "Aviation Wire",
+   "airlines": [
+    "トキエア"
+   ],
+   "category": "キャンペーン",
+   "title": "トキエア、片道3333円セール　全3路線12/28まで",
+   "link": "https://www.aviationwire.jp/archives/357219",
+   "published": "2026-12-24T02:40:07.000Z",
+   "summary": "民事再生手続中のトキエア（TOK/BV）は12月24日正午から、「年末感謝セール」を始める。全路線の対象便を片道3333円（税込み）で販売するもので、2027年1月4日から3月19日までの搭乗分が対象となる。販売期間は […]",
+   "routes": [],
+   "cities": [],
+   "salePeriod": "販売期間は […]",
+   "boardingPeriod": "",
+   "prices": [
+    "片道3333円"
+   ],
+   "firstSeen": "2026-12-24T04:03:32.430Z"
+  },
+  {
+   "id": "0584991c7b2a",
+   "source": "sky-budget",
+   "airlines": [
+    "Peach"
+   ],
+   "category": "LCC・FSCの航空券セール情報",
+   "title": "Peach、国内線と国際線を対象に片道5,000円からのセールを本日12月24日12時より開催",
+   "link": "https://sky-budget.com/2026/12/24/peach-aviation-sale-dec2026/",
+   "published": "2026-12-24T02:18:46.000Z",
+   "summary": "Peach Aviationは、国内線と国際線を対象とした片道5,000円からのセールを本日2026年12月24日12時から開催します。\n 今回のセールでは、国内線と国際線が対象となります。詳細は以下の通りです。\n【関西発着】新千歳・仙台・宮崎・那覇・ソウル5,000円～、石垣7,000円～、香港10,000円～、高雄・台北12,000円～、上海13,000円～\n【成田発着】ソウル5,000円～、",
+   "routes": [],
+   "cities": [
+    "大阪",
+    "札幌",
+    "仙台",
+    "宮崎",
+    "沖縄",
+    "ソウル",
+    "石垣",
+    "香港",
+    "高雄",
+    "台北",
+    "上海",
+    "東京",
+    "奄美",
+    "名古屋",
+    "福岡",
+    "タイ",
+    "神戸",
+    "静岡",
+    "韓国"
+   ],
+   "salePeriod": "販売期間】2026年12月24日 12:00～12月28日 23:59 【搭乗期間】2027年1月11日～2027年03月27日 *搭乗期間は路線によって異なります",
+   "boardingPeriod": "搭乗期間】2027年1月11日～2027年03月27日 *搭乗期間は路線によって異なります",
+   "prices": [
+    "片道5,000円から",
+    "5,000円～",
+    "7,000円～",
+    "10,000円～",
+    "12,000円～",
+    "13,000円～",
+    "6,000円～",
+    "17,000円～"
+   ],
+   "firstSeen": "2026-12-24T04:03:32.430Z"
+  },
+  {
+   "id": "8cabd9de6ad0",
+   "source": "sky-budget",
+   "airlines": [
+    "Peach"
+   ],
+   "category": "LCC・FSCの航空券セール情報",
+   "title": "Peach、年間搭乗者数1,000万人達成を記念し総額1,000万円相当のピーチポイントが当たるキャンペーンを開催",
+   "link": "https://sky-budget.com/2026/12/24/to-celebrate-reaching-10-million-annual-passengers-peach-is-launching-a-campaign-with-a-total-of-10-million-yen-worth-of-peach-points-to-be-won/",
+   "published": "2026-12-24T02:00:56.000Z",
+   "summary": "Peach Aviationは、2012年の就航以来初めて年間搭乗者数1,000万人を達成したことを記念し、「年間搭乗者1000万人達成 ほんま OOKINI!」キャンペーンを本日2026年12月24日より開始しました。本企画の目玉として、総額1,000万円相当のピーチポイントが当たるプレゼントキャンペーンが実施されます。\n 同キャンペーンは、2026年12月24日から2027年1月20日までの4",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "東京",
+    "大阪",
+    "名古屋",
+    "福岡",
+    "札幌",
+    "沖縄",
+    "仙台",
+    "神戸",
+    "静岡",
+    "石垣"
+   ],
+   "salePeriod": "12月1日より機内食とオリジナルグッズの新商品を発売 1/150スケールモデル新塗装A320neoなど <div",
+   "boardingPeriod": "",
+   "prices": [
+    "10,000円",
+    "1,000円",
+    "片道5,000円から"
+   ],
+   "firstSeen": "2026-12-24T04:03:32.430Z"
+  },
   {
    "id": "46147824b94b",
    "source": "sky-budget",
@@ -691,30 +792,6 @@
    "firstSeen": "2026-12-09T13:54:43.309Z"
   },
   {
-   "id": "9c96562c1087",
-   "source": "トラベルWatch",
-   "airlines": [
-    "JAL"
-   ],
-   "category": "",
-   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
-   "published": "2026-12-08T15:00:00.000Z",
-   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
-   "routes": [
-    "奄美⇄東京"
-   ],
-   "cities": [
-    "東京",
-    "奄美",
-    "タイ"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
-   "prices": [],
-   "firstSeen": "2026-12-09T00:26:33.367Z"
-  },
-  {
    "id": "1483aa6901bf",
    "source": "トラベルWatch",
    "airlines": [
@@ -737,6 +814,30 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "対象搭乗期間は2027年1月18日～5月31日",
+   "prices": [],
+   "firstSeen": "2026-12-09T00:26:33.367Z"
+  },
+  {
+   "id": "9c96562c1087",
+   "source": "トラベルWatch",
+   "airlines": [
+    "JAL"
+   ],
+   "category": "",
+   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
+   "published": "2026-12-08T15:00:00.000Z",
+   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
+   "routes": [
+    "奄美⇄東京"
+   ],
+   "cities": [
+    "東京",
+    "奄美",
+    "タイ"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
    "prices": [],
    "firstSeen": "2026-12-09T00:26:33.367Z"
   },
@@ -1351,28 +1452,6 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -1394,6 +1473,28 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -4749,6 +4850,23 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -4762,23 +4880,6 @@
    "cities": [
     "神戸"
    ],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
