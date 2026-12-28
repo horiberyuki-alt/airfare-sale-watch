@@ -1,15 +1,45 @@
 {
- "updatedAt": "2026-12-27T20:15:53.987Z",
- "count": 187,
+ "updatedAt": "2026-12-28T01:48:48.651Z",
+ "count": 188,
  "log": [
   "TRAICY: 30 items, 7 sale-ish",
   "TRAICY: 30 items, 0 sale-ish",
-  "sky-budget: 10 items, 0 sale-ish",
+  "sky-budget: 10 items, 1 sale-ish",
   "トラベルWatch: 15 items, 1 sale-ish",
   "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 403 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "892620381422",
+   "source": "sky-budget",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "LCC・FSCの航空券セール情報",
+   "title": "ANA、国内線対象運賃の利用で最大50％のボーナスマイルを進呈するキャンペーンを開始",
+   "link": "https://sky-budget.com/2026/12/28/ana-launches-a-campaign-offering-up-to-50-in-bonus-miles-for-travel-on-eligible-domestic-flights/",
+   "published": "2026-12-27T20:56:39.000Z",
+   "summary": "全日本空輸（ANA）は、国内線の対象運賃利用者を対象に、通常のフライトマイルに加えて積算率を上乗せする「国内線対象運賃『フレックス・ANAカード優待割引・Biz』での搭乗で、ボーナスマイルプレゼントキャンペーンを実施しています。キャンペーンの参加登録期間は、2026年12月25日（金）から2027年2月28日（日）までとなっています。\n 本キャンペーンでは、期間中に参加登録を済ませたうえで、対象と",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "東京",
+    "大阪",
+    "名古屋",
+    "福岡",
+    "札幌",
+    "沖縄",
+    "仙台",
+    "神戸",
+    "静岡",
+    "石垣"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "搭乗期間や利用クラスに応じて通常のフライトマイルに20〜50％の積算率上乗せ分がボーナスマイルとしてプレゼントされます",
+   "prices": [],
+   "firstSeen": "2026-12-28T01:48:48.651Z"
+  },
   {
    "id": "97cbc79081c1",
    "source": "トラベルWatch",
@@ -948,30 +978,6 @@
    "firstSeen": "2026-12-09T13:54:43.309Z"
   },
   {
-   "id": "9c96562c1087",
-   "source": "トラベルWatch",
-   "airlines": [
-    "JAL"
-   ],
-   "category": "",
-   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
-   "published": "2026-12-08T15:00:00.000Z",
-   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
-   "routes": [
-    "奄美⇄東京"
-   ],
-   "cities": [
-    "東京",
-    "奄美",
-    "タイ"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
-   "prices": [],
-   "firstSeen": "2026-12-09T00:26:33.367Z"
-  },
-  {
    "id": "1483aa6901bf",
    "source": "トラベルWatch",
    "airlines": [
@@ -994,6 +1000,30 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "対象搭乗期間は2027年1月18日～5月31日",
+   "prices": [],
+   "firstSeen": "2026-12-09T00:26:33.367Z"
+  },
+  {
+   "id": "9c96562c1087",
+   "source": "トラベルWatch",
+   "airlines": [
+    "JAL"
+   ],
+   "category": "",
+   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
+   "published": "2026-12-08T15:00:00.000Z",
+   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
+   "routes": [
+    "奄美⇄東京"
+   ],
+   "cities": [
+    "東京",
+    "奄美",
+    "タイ"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
    "prices": [],
    "firstSeen": "2026-12-09T00:26:33.367Z"
   },
@@ -1608,28 +1638,6 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -1651,6 +1659,28 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -5006,6 +5036,23 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -5019,23 +5066,6 @@
    "cities": [
     "神戸"
    ],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
