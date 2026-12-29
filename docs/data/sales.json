@@ -1,15 +1,73 @@
 {
- "updatedAt": "2026-12-28T20:27:29.290Z",
- "count": 191,
+ "updatedAt": "2026-12-29T04:03:50.447Z",
+ "count": 193,
  "log": [
   "TRAICY: 30 items, 7 sale-ish",
-  "TRAICY: 30 items, 2 sale-ish",
+  "TRAICY: 30 items, 3 sale-ish",
   "sky-budget: 10 items, 2 sale-ish",
   "トラベルWatch: 15 items, 0 sale-ish",
   "Aviation Wire: 10 items, 0 sale-ish",
   "スカイマーク公式: ERROR HTTP 403 http://www.skymark.co.jp/ja/campaign/index.php"
  ],
  "items": [
+  {
+   "id": "2cb9ddd7a67f",
+   "source": "sky-budget",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "FSC・LCCのセール・キャンペーン情報",
+   "title": "ANA、対象商品の予約・利用で「GREEN×EXPO 2027」入場チケットがもれなく貰えるキャンペーンを実施",
+   "link": "https://sky-budget.com/2026/12/29/ana-launches-campaign-offering-a-guaranteed-admission-ticket-to-greenxexpo-2027/",
+   "published": "2026-12-29T03:34:34.000Z",
+   "summary": "ANA（全日本空輸）は、「ANAでGREEN×EXPO 2027に行こう！入場チケットプレゼントキャンペーン」を実施しています。\n 期間中に参加登録のうえ、対象となる国内旅行商品を予約・利用した人を対象に、もれなく「GREEN×EXPO 2027」の入場チケット（1日券）をプレゼントするものです。参加登録・予約期間は2026年12月28日14時から2027年2月28日23時59分まで、対象出発期間",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "東京",
+    "大阪",
+    "名古屋",
+    "福岡",
+    "札幌",
+    "沖縄",
+    "仙台",
+    "神戸",
+    "静岡",
+    "石垣"
+   ],
+   "salePeriod": "予約期間は2026年12月28日14時から2027年2月28日23時59分まで、対象出発期間（宿泊日）は2026年12月29日から2027年2月28日までとなります",
+   "boardingPeriod": "",
+   "prices": [
+    "40,000円"
+   ],
+   "firstSeen": "2026-12-29T04:03:50.447Z"
+  },
+  {
+   "id": "93e9a3b876dc",
+   "source": "TRAICY",
+   "airlines": [
+    "スターフライヤー"
+   ],
+   "category": "セール・特別運賃",
+   "title": "スターフライヤー、北九州〜台北/桃園線で割引クーポン配布　片道2,000円引き",
+   "link": "https://www.traicy.com/posts/20261229402439/",
+   "published": "2026-12-28T21:15:32.000Z",
+   "summary": "スターフライヤーは、「STARFRIDAY」で、北九州〜台北/桃園線で利用できる割引クーポンを12月25日から29日まで配布している。 プロモーションコード「SFD26DEC1」を公式サイトの国際線空席照会で入力すると、 […]",
+   "routes": [
+    "北九州⇄台北"
+   ],
+   "cities": [
+    "北九州",
+    "台北",
+    "台湾"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "搭乗期間は2027年2月1日から7月31日まで",
+   "prices": [
+    "2,000円"
+   ],
+   "firstSeen": "2026-12-29T04:03:50.447Z"
+  },
   {
    "id": "1fd62e71733f",
    "source": "TRAICY",
@@ -1064,6 +1122,30 @@
    "firstSeen": "2026-12-09T13:54:43.309Z"
   },
   {
+   "id": "9c96562c1087",
+   "source": "トラベルWatch",
+   "airlines": [
+    "JAL"
+   ],
+   "category": "",
+   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
+   "published": "2026-12-08T15:00:00.000Z",
+   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
+   "routes": [
+    "奄美⇄東京"
+   ],
+   "cities": [
+    "東京",
+    "奄美",
+    "タイ"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
+   "prices": [],
+   "firstSeen": "2026-12-09T00:26:33.367Z"
+  },
+  {
    "id": "1483aa6901bf",
    "source": "トラベルWatch",
    "airlines": [
@@ -1086,30 +1168,6 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "対象搭乗期間は2027年1月18日～5月31日",
-   "prices": [],
-   "firstSeen": "2026-12-09T00:26:33.367Z"
-  },
-  {
-   "id": "9c96562c1087",
-   "source": "トラベルWatch",
-   "airlines": [
-    "JAL"
-   ],
-   "category": "",
-   "title": "JAL、羽田～奄美が1万7600円からのタイムセール開始。世界自然遺産登録5周年で",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2163006.html",
-   "published": "2026-12-08T15:00:00.000Z",
-   "summary": "JALは、奄美群島路線に限定したタイムセールを12月9日0時～10日23時59分に実施する。対象搭乗期間は2027年1月5日～3月27日。",
-   "routes": [
-    "奄美⇄東京"
-   ],
-   "cities": [
-    "東京",
-    "奄美",
-    "タイ"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は2027年1月5日～3月27日",
    "prices": [],
    "firstSeen": "2026-12-09T00:26:33.367Z"
   },
@@ -1724,6 +1782,28 @@
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
   {
+   "id": "4b493a265bb8",
+   "source": "トラベルWatch",
+   "airlines": [
+    "ANA"
+   ],
+   "category": "",
+   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
+   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
+   "published": "2026-11-25T21:00:00.000Z",
+   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
+   "routes": [],
+   "cities": [
+    "タイ",
+    "ハワイ",
+    "バンコク"
+   ],
+   "salePeriod": "",
+   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
+   "prices": [],
+   "firstSeen": "2026-11-26T03:50:39.642Z"
+  },
+  {
    "id": "c18127e82578",
    "source": "トラベルWatch",
    "airlines": [
@@ -1745,28 +1825,6 @@
    ],
    "salePeriod": "",
    "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-11-26T03:50:39.642Z"
-  },
-  {
-   "id": "4b493a265bb8",
-   "source": "トラベルWatch",
-   "airlines": [
-    "ANA"
-   ],
-   "category": "",
-   "title": "ANA、国際線タイムセール30日まで。ハワイ往復11万800円～、バンコク往復7万8000円～",
-   "link": "https://travel.watch.impress.co.jp/docs/news/2159165.html",
-   "published": "2026-11-25T21:00:00.000Z",
-   "summary": "ANAは、国際線タイムセールを11月25日0時～30日23時59分に実施している。対象搭乗期間は12月1日～2027年8月31日（路線により異なる）。",
-   "routes": [],
-   "cities": [
-    "タイ",
-    "ハワイ",
-    "バンコク"
-   ],
-   "salePeriod": "",
-   "boardingPeriod": "対象搭乗期間は12月1日～2027年8月31日（路線により異なる）",
    "prices": [],
    "firstSeen": "2026-11-26T03:50:39.642Z"
   },
@@ -5122,23 +5180,6 @@
    "firstSeen": "2026-10-13T08:41:44.838Z"
   },
   {
-   "id": "f0f308db78ea",
-   "source": "スカイマーク公式",
-   "airlines": [
-    "スカイマーク"
-   ],
-   "title": "年末年始の航空券・飛行機の予約",
-   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
-   "published": "2026-10-10T05:20:58.024Z",
-   "summary": "",
-   "routes": [],
-   "cities": [],
-   "salePeriod": "",
-   "boardingPeriod": "",
-   "prices": [],
-   "firstSeen": "2026-10-10T05:20:58.024Z"
-  },
-  {
    "id": "35f3498dc8f3",
    "source": "スカイマーク公式",
    "airlines": [
@@ -5152,6 +5193,23 @@
    "cities": [
     "神戸"
    ],
+   "salePeriod": "",
+   "boardingPeriod": "",
+   "prices": [],
+   "firstSeen": "2026-10-10T05:20:58.024Z"
+  },
+  {
+   "id": "f0f308db78ea",
+   "source": "スカイマーク公式",
+   "airlines": [
+    "スカイマーク"
+   ],
+   "title": "年末年始の航空券・飛行機の予約",
+   "link": "https://www.skymark.co.jp/ja/campaign/newyear/",
+   "published": "2026-10-10T05:20:58.024Z",
+   "summary": "",
+   "routes": [],
+   "cities": [],
    "salePeriod": "",
    "boardingPeriod": "",
    "prices": [],
